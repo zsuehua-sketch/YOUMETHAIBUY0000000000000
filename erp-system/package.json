@@ -1,0 +1,17 @@
+{
+  "name": "youmethaibuy-erp",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Youmethaibuy ERP - 自建账号版",
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "scripts": {
+    "install:all": "cd server && npm install && cd ../client && npm install",
+    "dev:server": "cd server && npm run dev",
+    "dev:client": "cd client && npm run dev",
+    "seed": "cd server && npm run seed",
+    "build": "npm install --prefix client && npm install --prefix server && npm run build --prefix client && npm run build --prefix server",
+    "start": "npm run seed --prefix server && npm start --prefix server"
+  }
+}
